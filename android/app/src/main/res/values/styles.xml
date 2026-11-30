@@ -1,0 +1,12 @@
+<resources>
+    <style name="LindenBaseTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#141611</item>
+        <item name="android:navigationBarColor">#141611</item>
+        <item name="android:colorAccent">#C5D86D</item>
+        <item name="android:windowBackground">#141611</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.Linden" parent="@style/LindenBaseTheme" />
+</resources>
